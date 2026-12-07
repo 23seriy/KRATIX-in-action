@@ -6,7 +6,7 @@ COPY main.go .
 
 RUN go build -o /pipeline .
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN adduser -D -u 10001 appuser
 
