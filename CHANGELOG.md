@@ -10,7 +10,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 - (Unreleased items go here)
 
 ### Changed
-- (Changes go here)
+- Upgraded the pipeline Go toolchain and CI validation to Go 1.27.
 
 ### Fixed
 - (Bug fixes go here)
