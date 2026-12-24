@@ -11,7 +11,7 @@ databases, and monitoring through Promises, while pipelines handle validation, s
 ![Kratix](https://img.shields.io/badge/Kratix-0.17-7B2D8E?logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-1.32-326CE5?logo=kubernetes&logoColor=white)
 ![Minikube](https://img.shields.io/badge/Minikube-local-F7B93E?logo=kubernetes&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.15-3776AB?logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-1.27-00ADD8?logo=go&logoColor=white)
 
 > 📝 **Read the full walkthrough on Medium:** *(link to be added after publishing)*
