@@ -49,3 +49,40 @@ updates:
     open-pull-requests-limit: 3
     commit-message:
       prefix: "[deps] "
+
+  - package-ecosystem: "pip"
+    directory: "/apps/schedule-service"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 3
+    commit-message:
+      prefix: "[deps] "
+
+  - package-ecosystem: "pip"
+    directory: "/apps/stats-service"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 3
+    commit-message:
+      prefix: "[deps] "
+
+  # Remaining Docker images
+  - package-ecosystem: "docker"
+    directory: "/apps/schedule-service"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 3
+    commit-message:
+      prefix: "[deps] "
+
+  - package-ecosystem: "docker"
+    directory: "/apps/stats-service"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 3
+    commit-message:
+      prefix: "[deps] "
